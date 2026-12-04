@@ -7,9 +7,11 @@ import DashboardHeader from "../components/DashboardHeader";
 import "./Tasks.css";
 import { Link } from "react-router-dom";
 
-const TASK_API_URL = "http://localhost:8080/api/tasks";
-const PROJECT_API_URL = "http://localhost:8080/api/projects";
-const USER_API_URL = "http://localhost:8080/api/users";
+const TASK_API_URL = "https://work-sync-backend-9e8z.vercel.app/api/tasks";
+
+const PROJECT_API_URL = "https://work-sync-backend-9e8z.vercel.app/api/projects";
+
+const USER_API_URL = "https://work-sync-backend-9e8z.vercel.app/api/users";
 
 function Tasks() {
 
