@@ -1,0 +1,19 @@
+
+.dashboard-content {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 20px;
+    min-height: 200px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-content h2 {
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+.dashboard-content p {
+    color: #64748b;
+    font-size: 15px;
+}
