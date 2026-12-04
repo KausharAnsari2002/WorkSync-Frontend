@@ -7,7 +7,7 @@ import Sidebar from "../components/Sidebar";
 import DashboardHeader from "../components/DashboardHeader";
 import "./Projects.css";
 
-const API_URL = "http://localhost:8080/api/projects";
+const API_URL = "https://work-sync-backend-9e8z.vercel.app/api/projects";
 
 function Projects() {
 
