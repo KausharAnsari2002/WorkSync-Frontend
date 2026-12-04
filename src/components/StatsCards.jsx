@@ -21,7 +21,7 @@ function DashboardStats() {
                 if (user.role === "employee") {
 
                     const response = await fetch(
-                        "http://localhost:8080/api/tasks/my-tasks",
+                        "https://work-sync-backend-9e8z.vercel.app/api/tasks/my-tasks",
                         {
                             headers: {
                                 Authorization: `Bearer ${token}`
@@ -86,17 +86,17 @@ function DashboardStats() {
                         await Promise.all([
 
                             fetch(
-                                "http://localhost:8080/api/tasks/admin/stats",
+                               
                                 { headers }
                             ),
 
                             fetch(
-                                "http://localhost:8080/api/projects/admin/all",
+                                "https://work-sync-backend-9e8z.vercel.app/api/projects/admin/all",
                                 { headers }
                             ),
 
                             fetch(
-                                "http://localhost:8080/api/users/employees",
+                                "https://work-sync-backend-9e8z.vercel.app/api/users/employees",
                                 { headers }
                             )
 

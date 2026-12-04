@@ -7,7 +7,7 @@ import Sidebar from "../components/Sidebar";
 import DashboardHeader from "../components/DashboardHeader";
 import "./TaskDetails.css";
 
-const TASK_API_URL = "http://localhost:8080/api/tasks";
+const TASK_API_URL = "https://work-sync-backend-9e8z.vercel.app/api/tasks";
 
 function TaskDetails() {
 
